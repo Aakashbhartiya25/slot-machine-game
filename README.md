@@ -1,4 +1,5 @@
 # 🎰 Slot Machine Game
+PLAY ON THE LINK HERE: https://aakashbhartiya.itch.io/slot-machine-game
 
 A Unity-based slot machine game developed as part of a game development project.
 
