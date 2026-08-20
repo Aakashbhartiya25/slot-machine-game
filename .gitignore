@@ -9,4 +9,6 @@
 *.csproj
 *.sln
 *.slnx
-WebGL Build/
+
+!WebGL Build/Build/
+!WebGL Build/Build/**
